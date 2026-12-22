@@ -7,7 +7,7 @@ Upgrades over V1:
 - Eliminates all descriptive multi-line case notes; adds concise quantitative cue (z < 4 mm: 44.8%)
 - Closed 4-sided pure-black COMPAG axes
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_fig8_v2.py
+  python generate_fig8_v2.py
 """
 import csv
 import json

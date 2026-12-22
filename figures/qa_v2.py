@@ -1,11 +1,12 @@
 """Run automated PDF typography (>=5 pt) and geometry collision QA on a V2 figure."""
+import os
 import json
 import subprocess
 import sys
 from pathlib import Path
 
-AUDIT_PY = "<USER_HOME>/.codex/tools/nature-skills-runtime/bin/python"
-SCRIPTS = Path("<USER_HOME>/.agents/skills/nature-figure/scripts")
+AUDIT_PY = os.environ.get("AUDIT_PYTHON", sys.executable)
+SCRIPTS = Path(os.environ.get("AUDIT_SCRIPTS_DIR", str(Path(__file__).resolve().parent / "audit_scripts")))
 
 
 def run_qa(pdf_path: str):

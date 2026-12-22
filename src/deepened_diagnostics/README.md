@@ -1,11 +1,11 @@
 # 番茄节间论文补强计算套件 v1
 
-套件固定在项目 实验阶段文件夹/实验/compag_revision_phase2/kit_v1 下运行。所有相对位置均以该目录为起点。需要保留项目树、原始冻结缓存与三套本机 Python 环境。
+套件固定在项目 ${TOMATO_EXP_ROOT}/compag_revision_phase2/kit_v1 下运行。所有相对位置均以该目录为起点。需要保留项目树、原始冻结缓存与三套本机 Python 环境。
 
 ## 从终端启动
 
 ```zsh
-cd "$HOME/Desktop/PGT-4D重建实验/实验阶段文件夹/实验/compag_revision_phase2/kit_v1"
+cd "${TOMATO_EXP_ROOT:-.}/compag_revision_phase2/kit_v1"
 zsh start.zsh check
 zsh start.zsh all
 ```

@@ -10,7 +10,7 @@ Meets and exceeds all Elsevier COMPAG Graphical Abstract requirements:
 - Harmonized color palette locked with Fig. 1(d) and Fig. 8(c) — explicitly splitting L5 (55.6%) and L6 (11.1%)
 
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_graphical_abstract.py
+  python generate_graphical_abstract.py
 """
 import importlib.util
 import json

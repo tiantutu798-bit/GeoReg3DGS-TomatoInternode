@@ -7,7 +7,7 @@ Major V2 redesign:
   topological rejection schematics (Weak neighbor / Omission / Reappearance / Correct control)
 - Panel (e) enlarges 3D shaded Pheno4D clouds and adds a red dashed zoom-in inset on T02 leaf 10<->12 mismatch
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_fig6_v2.py
+  python generate_fig6_v2.py
 """
 import csv
 import sys

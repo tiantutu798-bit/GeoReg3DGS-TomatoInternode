@@ -6,7 +6,7 @@ Upgrades over V1:
 - Panel (b) removes all colored text & verbose notes; pure black annotations + crisp 3-definition zoom
 - Panel (c)-(d) closed 4-sided pure-black COMPAG boxes (Feng Fig. 11 style) with inline MAE/Bias/n
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_fig4_v2.py
+  python generate_fig4_v2.py
 """
 import csv
 import io

@@ -2,7 +2,7 @@
 
 Pure English, 100% pure black text, zero colored text backgrounds, high-density 5-panel layout (a)-(e).
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_fig2_v2.py
+  python generate_fig2_v2.py
 """
 import csv
 import hashlib

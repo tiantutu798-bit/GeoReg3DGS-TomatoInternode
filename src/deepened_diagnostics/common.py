@@ -26,8 +26,8 @@ cv2.setNumThreads(1)
 sc.cv2=types.SimpleNamespace(imread=lambda p,*a:cv2.imread(str(track(p)),*a),
     IMREAD_GRAYSCALE=cv2.IMREAD_GRAYSCALE,distanceTransform=cv2.distanceTransform,DIST_L2=cv2.DIST_L2)
 PY=Path(sys.executable)
-GS=Path.home()/'TJR-M5-Validation/venv/bin/python'
-RF=Path.home()/'Documents/开发工具/environments/science-plot/bin/python'
+GS = Path(os.environ.get("MPSPLAT_PYTHON", sys.executable))
+RF = Path(os.environ.get("PLOT_PYTHON", sys.executable))
 BS='20261208_stage6_lopo_v3'
 DAYS=['2025-'+x for x in ('06-12','06-17','06-20','06-24','06-26','07-16','07-21','07-29')]
 ABL=DAYS[::3]

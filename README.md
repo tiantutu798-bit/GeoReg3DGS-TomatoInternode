@@ -77,13 +77,17 @@ All raw multi-view RGB images, third-party point clouds, and original public org
 
 ## 4. Environment & Reproducibility Notes
 
-- **Tested Environment**: Python 3.12, PyTorch, SciPy (`scipy.optimize.milp`), NumPy, OpenCV, Pillow, Matplotlib 3.10+, COLMAP 4.2.1, OpenMVS 2.4.0, SAM 2 (`sam2`), TreeQSM 2.4.1.
-- **Path Configuration**: All local absolute paths from the authors' workstation have been sanitized to `<TOMATO_EXP_ROOT>` (or environment variable `TOMATO_EXP_ROOT`). Before executing full reconstruction or figure scripts against downloaded third-party datasets, set `export TOMATO_EXP_ROOT=/path/to/your/workspace` and organize datasets as shown in `configs/paths.example.json`.
-- **Fixed Random Seeds**: COLMAP `17`, primary axis `58051`, target normalization `793`, TJR `792 / 793 / 794`.
+- **Tested Environment**: Python 3.12, PyTorch, SciPy (`scipy.optimize.milp`), NumPy, scikit-learn, OpenCV, Pillow, Matplotlib 3.10+, COLMAP 4.2.1, OpenMVS 2.4.0, SAM 2 (`sam2`), TreeQSM 2.4.1 (`octave-cli`), `lpips`.
+- **Self-Contained Module Resolution**: All 196 local Python modules across `src/frontend/`, `src/backend/`, `src/evaluation/`, and `src/deepened_diagnostics/` are included with zero missing local dependencies. Add the four source directories to `PYTHONPATH` before running any module:
+  ```bash
+  export PYTHONPATH="src/frontend:src/backend:src/evaluation:src/deepened_diagnostics:${PYTHONPATH:-}"
+  ```
+- **Path & Runtime Configuration**: All workstation-specific absolute paths have been removed and parameterized via environment variables (gracefully falling back to `sys.executable` or repository-relative paths): `TOMATO_EXP_ROOT` (workspace root), `TOOLS_ROOT`, `SAM2_ROOT` / `SAM2_PYTHON`, `MPSPLAT_ROOT` / `MPSPLAT_PYTHON`, `GEOMETRY_PYTHON`, `PLOT_PYTHON`, and `TREEQSM_INSTALL_DIR`. See `configs/paths.example.json` for dataset layout conventions.
+- **Fixed Random Seeds**: COLMAP `17`, primary axis `58051`, target normalization `793`, TJR `792 / 793 / 794`, ExtraTrees learned front-end `792`.
 
 ---
 
-## 5. Acknowledgements & Funding
+## 5. Acknowledgments & Funding
 
 This work was supported by the project "Agricultural Meteorological Data Collection and Processing" (Grant No. 202401054) and the project "Data Compliance and Security Protection Capability Research" (Grant No. (2024)00033). We thank the TomatoPGT, TomatoWUR, and Pheno4D teams for publicly releasing the multi-view tomato datasets used in this study, and the open-source community for maintaining COLMAP, OpenMVS, SAM 2, gsplat, TreeQSM, and SciPy.
 

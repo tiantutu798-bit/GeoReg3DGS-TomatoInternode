@@ -7,7 +7,7 @@ Upgrades over V1:
 - Panel (d) pairs real cross-date support strips with schematic common-interval geometry
 - All panels use closed 4-sided pure-black boxes and pure-black labels
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_fig5_v2.py
+  python generate_fig5_v2.py
 """
 import ast
 import csv

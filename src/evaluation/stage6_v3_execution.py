@@ -1,4 +1,5 @@
 """Shared paths, atomic seals, Seatbelt policies and resource logging for Stage 6."""
+import sys
 from datetime import datetime
 from hashlib import file_digest
 import json
@@ -20,11 +21,11 @@ FOLDS = {"fold_1": ("BFS", "BBH", "CH"), "fold_2": ("CH", "BFS", "BBH"), "fold_3
 PRIOR = ROOT / "logs" / PRIOR_BATCH
 BUNDLES = PRIOR / "sealed_reference_bundles"
 PRINTED_BOARD = CORPUS / "Zenodo/sample_MetashapePRJ_Beef_Steak_5_8_2025/marker_points.csv"
-TOOLS = Path.home() / "Documents/开发工具"
-SAM = TOOLS / "SAM2.1前景提取/运行环境/bin/python"
+TOOLS = Path(os.environ.get("TOOLS_ROOT", str(Path.cwd() / "tools")))
+SAM = Path(os.environ.get("SAM2_PYTHON", sys.executable))
 SFM = TOOLS / "environments/sfm-colmap/bin/python"
-SKEL = TOOLS / "environments/plant-tsdf-mesh/bin/python"
-TJR = Path.home() / "TJR-M5-Validation/venv/bin/python"
+SKEL = Path(os.environ.get("GEOMETRY_PYTHON", sys.executable))
+TJR = Path(os.environ.get("MPSPLAT_PYTHON", sys.executable))
 PROTOCOL = ROOT / "configs/stage6_lopo_protocol_v3.json"
 PARENT_LOG = ROOT / "logs" / PARENT_BATCH
 PREDICTION_VIEWS = PARENT_LOG / "prediction_views.csv"

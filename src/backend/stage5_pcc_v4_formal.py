@@ -1,4 +1,5 @@
 """Sign stage-33 contracts and run stage-33A only from verified read-only inputs."""
+import os
 import argparse
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -19,7 +20,7 @@ CONFIG=ROOT/"configs/stage5_pcc_preregistration_20261207_v4.json"
 FREEZE=ROOT/"configs/stage5_pcc_mechanism_e6_frozen_v4_20261207.json"
 LOPO=ROOT/"configs/stage5_pcc_3fold_lopo_manifest_v4_20261207.json"
 DEVELOPMENT=ROOT/"results/32"/BATCH
-MPS=Path("<USER_HOME>/TJR-M5-Validation")
+MPS = Path(os.environ.get("MPSPLAT_ROOT", str(ROOT / "external/mpsplat")))
 FORMAL=ROOT/"results/33A"/BATCH
 PARENT=ROOT/"configs/stage5_pcc_mechanism_e6_frozen_v3_20261206.json"
 V2_MECHANISM=ROOT/"configs/stage5_pcc_mechanism_e6_frozen_20261206.json"

@@ -8,7 +8,7 @@ Major V2 overhaul (fixing V1's low-density 2-panel Excel-table look):
              directly from runs_v2.csv (4,436 logged runs)
 - Panel (d): NEW! Cumulative runtime share breakdown revealing 3DGS training + TJR = 67.5% of total compute
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_fig9_v2.py
+  python generate_fig9_v2.py
 """
 import csv
 import sys

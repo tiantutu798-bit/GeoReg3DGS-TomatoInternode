@@ -1,7 +1,7 @@
 """COMPAG V2 Figure 1: Overall architecture (pure English, pure black text, zero text background boxes).
 
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_fig1_v2.py
+  python generate_fig1_v2.py
 """
 import csv
 import json

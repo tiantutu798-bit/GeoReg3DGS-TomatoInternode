@@ -5,7 +5,7 @@ Upgrades over V1:
 - 2x2 real multi-station cross-section matrix (lower stem B1 fail 3/8 vs B2 8/8; mid stem B1 6/8 vs B2 8/8)
 - Closed 4-sided pure-black axes, black-edged bars, zero colored text
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_fig3_v2.py
+  python generate_fig3_v2.py
 """
 import ast
 import csv

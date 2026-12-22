@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 export PYTHONDONTWRITEBYTECODE=1 PYTORCH_ENABLE_MPS_FALLBACK=1 GIT_OPTIONAL_LOCKS=0
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
-py="$HOME/Documents/开发工具/SAM2.1前景提取/运行环境/bin/python"
+py="${SAM2_PYTHON:-python3}"
 if (( $# == 0 )); then set -- check; fi
 case "$1" in
   check|status) exec "$py" -I -B -u "$PWD/runner.py" "$1" ;;

@@ -5,7 +5,7 @@ Major V2 upgrade:
 - Adds Panel (b): two real 15 mm local-sphere 3D point clouds showing real T0 -> T3 node refinement
 - Removes all colored text and multi-line descriptive footnotes; closed 4-sided pure-black COMPAG axes
 Run with:
-  <LOCAL_CONDA_ENVS>/science-plot/bin/python generate_fig7_v2.py
+  python generate_fig7_v2.py
 """
 import csv
 import json

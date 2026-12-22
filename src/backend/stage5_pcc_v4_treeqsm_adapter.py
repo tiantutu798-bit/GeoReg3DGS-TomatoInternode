@@ -13,7 +13,7 @@ from scipy.spatial import cKDTree
 from stage5_pcc_v4_prediction import csv_save, dump, load
 from stage5_pcc_bfs_preflight import digest
 
-INSTALL = Path("<LOCAL_CONDA_ENVS>/pcc-treeqsm-octave-20261206")
+INSTALL = Path(os.environ.get("TREEQSM_INSTALL_DIR", str(Path.cwd() / "tools/treeqsm-octave")))
 STATS = INSTALL / "addons-20261206-v2/statistics-release-1.7.7/inst"
 REPO = INSTALL / "TreeQSM-2.4.1"
 RUNTIME = INSTALL / "runtime"
