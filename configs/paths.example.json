@@ -1,0 +1,7 @@
+{
+  "TOMATO_EXP_ROOT": "/path/to/your/workspace",
+  "tomatopgt_dir": "${TOMATO_EXP_ROOT}/TomatoPGT",
+  "tomatowur_dir": "${TOMATO_EXP_ROOT}/TomatoWUR",
+  "pheno4d_dir": "${TOMATO_EXP_ROOT}/Pheno4D",
+  "outputs_dir": "${TOMATO_EXP_ROOT}/outputs"
+}

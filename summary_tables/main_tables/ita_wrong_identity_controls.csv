@@ -1,0 +1,13 @@
+case,seed,expected_eligible,true_target,eligible,route,selected,wrong_identity_full,recovered
+correct_identity,6350137,True,e2,True,persistent_direct_prediction,e2,False,
+weak_neighbor,6350137,False,bypass:n1:n3,False,not_direct_neighbors,bypass:n1:n3,False,
+omission,6350137,False,,False,identity_missing,,False,
+reappearance,6350137,False,e1,False,gap_recovery_outside_adjacent_date_measurement,,False,True
+correct_identity,6350138,True,e2,True,persistent_direct_prediction,e2,False,
+weak_neighbor,6350138,False,bypass:n1:n3,False,not_direct_neighbors,bypass:n1:n3,False,
+omission,6350138,False,,False,identity_missing,,False,
+reappearance,6350138,False,e1,False,gap_recovery_outside_adjacent_date_measurement,,False,True
+correct_identity,6350139,True,e2,True,persistent_direct_prediction,e2,False,
+weak_neighbor,6350139,False,bypass:n1:n3,False,not_direct_neighbors,bypass:n1:n3,False,
+omission,6350139,False,,False,identity_missing,,False,
+reappearance,6350139,False,e1,False,gap_recovery_outside_adjacent_date_measurement,,False,True

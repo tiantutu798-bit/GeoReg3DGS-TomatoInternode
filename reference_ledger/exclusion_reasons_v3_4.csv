@@ -1,0 +1,9 @@
+﻿plant,reason,pair_count
+BFS,release_canopy_compatibility_unqualified,1
+BFS,rgb_confirmed_rgb_axil_occluded,1
+BFS,rgb_verified_chord_disagreement,4
+BBH,release_scale_disagreement,4
+CH,independent_board_not_qualified,9
+CH,release_scale_disagreement,2
+CH,rgb_confirmed_rgb_axil_occluded,3
+CH,rgb_verified_chord_disagreement,2

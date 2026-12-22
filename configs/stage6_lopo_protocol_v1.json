@@ -1,0 +1,332 @@
+{
+  "bfs_gates": {
+    "A": {
+      "absolute_transform_tolerance": 1e-09,
+      "qualification": "all 11 independent nominal pass"
+    },
+    "B": {
+      "max_scale_relative": 0.005,
+      "min_metric_vertices": 50,
+      "same_registered_modeling_view_set": true,
+      "scan": "BFS_2025-05-27",
+      "symmetric_median_nearest_mm": 0.5
+    },
+    "C": {
+      "candidate_pairs": 22,
+      "match_requirement": "byte equality of nodes and edges, and v7.3 match CSVs",
+      "new_forks_in_BFS": 0
+    }
+  },
+  "bfs_reference": {
+    "corners": 2,
+    "fragments": 4,
+    "ita_weights": {
+      "az_excess": 0.17,
+      "az_quadratic": 0.13,
+      "edge_change": 0.17,
+      "height": 0.65,
+      "horizontal": 0.19,
+      "reject_bias": 0.24,
+      "reject_slope": 0.72,
+      "salience": 0.17
+    },
+    "near_windows_mm": [
+      3.3,
+      5.0
+    ],
+    "spare": 0.31
+  },
+  "code_and_input_sha256": {
+    "<TOMATO_EXP_ROOT>/TomatoPGT数据集/Zenodo/sample_MetashapePRJ_Beef_Steak_5_8_2025/marker_points.csv": "99d21753e93e3bdce028a4edfc5b7852b8b1b9f36f6454e3e9dc89c8b16f4f81",
+    "<TOMATO_EXP_ROOT>/实验/configs/phase2_bfs_v7_7_frozen.json": "8ce44b33ba9358a9ca13c46b398fcff6faccd629877b30b717fe12ad8e2181aa",
+    "<TOMATO_EXP_ROOT>/实验/configs/stage3_bfs_ita_v7_3_frozen.json": "7f57d25bea98014fa53f2fa528b46a6ee8b4ffa0c42da68339557292e20b0c5d",
+    "<TOMATO_EXP_ROOT>/实验/configs/stage5_pcc_mechanism_e6_frozen_v4_20261207.json": "66a39b503017617e49588f367b6abddb60df1a5d9770bc0d280b0600f46dfb33",
+    "<TOMATO_EXP_ROOT>/实验/configs/stage6_mask_prompts_v1.json": "590c5b910e61cc46cb370deeaf086a6bf82692cce6bef780cc202e791db6a52b",
+    "<TOMATO_EXP_ROOT>/实验/configs/stage6_parameter_inventory_v1.json": "a4ea2cb4bc289e2d1d1f6f1646694decc1e77e0c5cc14b8f08cde371f6ac5589",
+    "<TOMATO_EXP_ROOT>/实验/logs/20261207_stage6_lopo_cache_and_blind/bfs_score_regression.json": "79d941ec74ad8c31c503795b2a9215f27fd0c2f0a19b354fa158054f451d7e0e",
+    "<TOMATO_EXP_ROOT>/实验/logs/20261207_stage6_lopo_cache_and_blind/isolation_regression_BFS.json": "a754b11fb6cda469cd5a36843b016e8bff9ddaa3ec40f468908e00b4c15e5ba9",
+    "<TOMATO_EXP_ROOT>/实验/logs/20261207_stage6_lopo_cache_and_blind/prediction_views.csv": "9eccd986055790a61666ced8b4a8a1cd4ce5e053d4a0ae06be4818528c1f81b9",
+    "<TOMATO_EXP_ROOT>/实验/logs/20261207_stage6_lopo_cache_and_blind/sealed_reference_bundles.json": "71cb9d6910650d7122130ad2802ba63a7d7fe535354434c1445a06b6d30e1669",
+    "<TOMATO_EXP_ROOT>/第六阶段LOPO解除阻断与共享缓存推进提示词_20261207.md": "2beef150e46a8c46865aef7e179e7b9a59860dadf6f704234bdd84a25fc1a666",
+    "configs/phase2_bfs_automatic.json": "108eea0b24798bb3548ee8d4b70ac50b3967d796da12bc6df4ac9024f7be618a",
+    "configs/split_folds_3fold_lopo.csv": "6e20b46b1afd23b548b2ddff4cf55dd4577e56fc03f7b99723abebb49e3a5871",
+    "logs/20261202_ita_bfs_full11_v6/donor_0508_rgb_labels.json": "b08eb51f56ac3de12f7758028ed0d8fae7edc8c148c186bbaeebd01d82c0a14f",
+    "scripts/08_bfs_mask_refinement_v7.py": "2524452b9a3152c8706995e531c01191ea76addfafd403b0be84d2bb70a4321d",
+    "scripts/08_bfs_masks.py": "aa421d3b3013d65c26fafe825563f272ae8db8aadf00905498d31093978d5050",
+    "scripts/09_bfs_sfm.py": "6957ebf16ae781cf55f598c6c726c2ff9d8e93cdfa2f11c1aae67976fc9539bf",
+    "scripts/10_bfs_scale.py": "ab3be2124b43420feaf9bf060232361bdc3b98d6ec56c7a1e4f50ba3746f00f1",
+    "scripts/10b_multiscale_board_scale.py": "fa1ab3837e44830a1938af42b5a0614f493a612e5e39be96d5db0fd07d784d54",
+    "scripts/12_13_bfs_inputs_v7.py": "ae86dd9aa0315a8a91a67dc63b5953ed43caf7a0f94de10b6a066b9e8cc59cc5",
+    "scripts/12_bfs_mvs.sh": "122cd068cb2c5c7b6222ec04a7829d2eabb585ee3231c8245104cd650f252ee5",
+    "scripts/13_bfs_gaussians.py": "e4cf450b5308fa35f30eb061e6c3b3eafbbfdd85e5585a4db80d24123f6a49ca",
+    "scripts/13_bfs_holdout.py": "84b12898f0013244640edf0bb177a866bfbd6c012cae5c61aae14f1711570d92",
+    "scripts/13_bfs_surface_v7.py": "e5f6efd4f638ed2f9de4a5b34724010568256bfef317ba84f39bf9aa9e949c35",
+    "scripts/13_bfs_surface_v7_3.py": "37bba8a7e99d9cc27763d97f54bb0f1c26624637bc4a8b5e101f209fa1815a71",
+    "scripts/14_bfs_automatic_junctions_v7_4.py": "d48d720eeceb04d1bcf4225ca6eafa8db65cdc4669fbbd03a1d99278a9cfe7aa",
+    "scripts/14_bfs_automatic_junctions_v7_5.py": "79980f679959e2a4c7cc5d97bc5d4ebdafc8dfaadf0898ade3f96e17b15985a4",
+    "scripts/14_bfs_automatic_junctions_v7_6.py": "c6457b74b512ecbda52fbf86d0843f7010c5b9fb44cd9704c8a5719e11c9b595",
+    "scripts/14_bfs_automatic_junctions_v7_7.py": "3484dfcb88ddbdbf08ae83455f319e1dbf827ababde0c0acb7079c2ea9f148f4",
+    "scripts/14_bfs_axis_candidates.py": "9cbaec135694e7942b1ef452dfab9ba3f6ce77369df12afd58b9d91af98495ec",
+    "scripts/14_bfs_axis_candidates_v7.py": "a29a06340a7c54509a5187b397c8bcac07b8431303eb3b0843206383b808bc4e",
+    "scripts/14_bfs_axis_candidates_v7_4.py": "a1ef87fed982a394d4c6f7379bcff53f78af000e89f98e1a80a95e55e9be13f9",
+    "scripts/14_bfs_axis_refinement_v7_6.py": "571c277e559cce1cc3d2c9ef2284b98456bbeab41aa24cd17d28c4273c2f20d0",
+    "scripts/14_bfs_rgb_skeleton.py": "11c83fc829011531901a1442ab41ec905c44a0319a7812d41b184c290623022e",
+    "scripts/14_bfs_rgb_skeleton_v7_2.py": "10c7acb44c0dd78821401dba887789dc3ffaf381a725c39e1cc3b74bb0df7e08",
+    "scripts/14_bfs_rgb_skeleton_v7_5.py": "73dc8b9ebd19e669ab4a0ff901c6c2c803189031584fdd59d1fe89cc17401403",
+    "scripts/14_bfs_ridge_lines_v7_6.py": "19d3cf490b29c4ee67b773448bfdea824b1fbffd1853fb35eebb42072e14998b",
+    "scripts/14_bfs_shell_first_v7_7.py": "b097a1e9e908be99841aca04b5176aa95996bf16b6ffa80b7ed9b415e31c76a2",
+    "scripts/15_bfs_acceptance_v7_1.py": "06671ebea56a4e51cdf2dcb32806958c80e44d7b35376d0079d87a31f873a3b0",
+    "scripts/15_bfs_acceptance_v7_4.py": "d4bdbb2b4aaf8de01df4c630eff02fb3fd0b6fbad6853ba9c8d486482c434024",
+    "scripts/15_bfs_acceptance_v7_5.py": "e1ce877875dd494bcc926a2bb4b5fc319f50aa3430144499b838f5420077b36d",
+    "scripts/15_bfs_automatic_measurement.py": "c6f25e963207af8eb0c82ceb7d4f5b5e1afefec27ed32f20bb3389d86ad65db3",
+    "scripts/15_bfs_measurement_v7_4.py": "491751e20823b8f9460d7776346cb7bea28128f0564b0c59378b9e286454f2fa",
+    "scripts/15_bfs_measurement_v7_5.py": "459ccaad9ae132f7c767050c31ebc5859d1b795387f5a23c8ecfe2f9cc429003",
+    "scripts/15_bfs_measurement_v7_7.py": "60b94498e22fc80e91110029bf2f665f43273f27f5fb403726b5630169280cf7",
+    "scripts/15_bfs_overlays_v7_4.py": "a68e7cd39a6b037cd32e4c89b6289d7a7f70cbdc04b8d26c205df0e5a8fa1869",
+    "scripts/15_bfs_pilot_v7_6.py": "f13221f5d6f89484f70f427b0296a86a1884923c9e3f48848c89ca4aa5cd1979",
+    "scripts/16_ita_alignment_and_candidates.py": "856baaa9495e8e229689eec7f1f6b838e91cae61c9f71995c9cc4cb5a6fce482",
+    "scripts/16_ita_alignment_and_candidates_v7_3.py": "7d38a4f1e2e2ab754a8196063950ae5fa2a9a37cec7847d28df8876025a69871",
+    "scripts/17_ita_baselines.py": "60402ce4cdf17f8ba558e640f7f2e5ef8251a5a59cd12bef2cdce1dbf68d89b6",
+    "scripts/18_ita_joint_milp_v7_3.py": "72f1a60401759cbfa253ff100bfc5811eca3118d417d2a8da643fe2ca66dd85b",
+    "scripts/19_ita_multiday_recovery_v7_3.py": "bfaea61ae1a8b89e6a3d0e5ba3707a247a735febd24e9c0ad5d8b02019d38944",
+    "scripts/20_ita_scoring.py": "ab338cb7e838d0704bb294b9a2e2c94d0332435325ac17b44d3104a7bd9fe904",
+    "scripts/20_ita_scoring_v7_3.py": "8ac1d153cbcc267df5538ae20137ad7a4643d9f16d8c954c092e955ca114f8cb",
+    "scripts/20c_ita_scoring_v3_4.py": "857ca67b7683d146b3ca4fd7460f973fb614d0ea49ef8b4e4820ac73126dae86",
+    "scripts/21_bfs_full11_report_v7_3.py": "7d4e7c0bd4fb66c0da92db78ed76d129e62acb587ad88859dfd26456257757ba",
+    "scripts/21_ita_synthetic_checks_v7_3.py": "a260bc5db325b8a76bfc8d163989b84f667d4bf19d49b9ec3af2c651622799e1",
+    "scripts/history_ita_v7_3.py": "287cfd927d02674fec25392ee0bacb1881e24d6ea17dcbec4fd63243afb34a63",
+    "scripts/ita_anchors.py": "a8dd6d5bf8dcbf7b2ccc0bae174c891bdb27cec446284ae4f04a94ef11516c01",
+    "scripts/ita_anchors_v7_2.py": "34d04638e8b08cbd2bd2922cc79e26bc2b4fdc66840b65e8a4e427029d901068",
+    "scripts/ita_anchors_v7_3.py": "40b5a70f775889014f46f4a5ffca71a83d4963a3b69b0017c9d39840e36373f6",
+    "scripts/ita_common.py": "fd0e232a36df22a4bbd54bb77507d60868b9977a10fed2974229bfe5230418b3",
+    "scripts/ita_registration.py": "0f0a164de09ea1b96c1da3d4db267b1fb1bb7da77621ed6f0534a7c90149da07",
+    "scripts/phase2_geometry.py": "8c206fd59ced0e887e60093ed1bf28f6def633615b64d764b8c5da7798a1d155",
+    "scripts/run_bfs_phase2_v7.py": "57625b5ed1f5b1e9f693dae784565f898804f22d3e8e3b98ddbed7e7ed5b3430",
+    "scripts/run_bfs_phase2_v7_1.py": "aaad3bab68f036871e76381a39d81683c88394ce4139f778533c5e7059bb49fd",
+    "scripts/run_bfs_phase2_v7_2.py": "48f259810db52333a639e7a1ce02cb37ff740d415c68d108c0205afb573fd6a6",
+    "scripts/run_bfs_phase2_v7_3.py": "a106a9b2cb5344dfcbf2ad241c99f5072e2569ba21838f1a54504615d3145259",
+    "scripts/run_bfs_phase2_v7_4.py": "ccd2b71aecb46b1eea753c4af849924c7b2f32fb1b37ba549f7c0c27d07f9f3f",
+    "scripts/run_bfs_phase2_v7_5.py": "2dab4f16b2044422ad93c7601e6ea9c558a34f391954ab4d13403b3b1052d989",
+    "scripts/run_bfs_phase2_v7_6.py": "fd450e1d982e696ebe6d865ea1dd152bebbcae1c67475ed97b6fde40b912a462",
+    "scripts/run_bfs_phase2_v7_7.py": "da44b1e3e1082b3ad8aed842cd09eecb4f3102961d56be78c1a0caf634fcac41",
+    "scripts/run_ita_bfs_v7.py": "2cb6f86d4795188376a1566aff2154db78d6bd2456a686708644ad0f7efbdd2b",
+    "scripts/run_ita_bfs_v7_2.py": "c689c2dae46e4e7f8b759bd3ce564002d13130c2d4b012fc02a3949d570a577b",
+    "scripts/run_ita_bfs_v7_3.py": "6895c38d562e7bda4bdbc569d32c35404e30cbda2d4625b69b236da0163e0834",
+    "scripts/run_ita_pilot_predictions.py": "0ef30ccf8af7eb206a69e65b114919890904bb01b8d87712dcf3a2da562be8ef",
+    "scripts/stage6_auto_mask_prompts.py": "ab35ce9792620c3d53ed90cd37c8b02b46b0089aea2009e4d9877b372a2fc417",
+    "scripts/stage6_board_scale.py": "d8ae719c6ec0aa44cebea8729d68d551fcf2164b262905cc5203e90e0d5cb505",
+    "scripts/stage6_cache_and_replay.py": "8ce3bf3409c05748a968e8201be1092306ce0e0db6739d129910e9cd7b811390",
+    "scripts/stage6_execution.py": "796a785cab84cf3872ef09719aa1749739e75438fc03a75e19fdf60fea4f2126",
+    "scripts/stage6_fold_selection.py": "f9cd7d8a66573a42243f8a6d44268009622b92096bed3c68d783bc53cdc5cd9e",
+    "scripts/stage6_geometry_inputs.py": "ab5cb43e44cc58bb2de0f2c7298d82a42de8d872c8194b4e738d933e70c3d8e8",
+    "scripts/stage6_isolated_scorer.py": "fe665f139edfd9f28297d93d3d5717c9d2e689f8632285f35496ce91b7c0c11c",
+    "scripts/stage6_ita_prediction.py": "7bc8870e2aeb71ed7b1697eeb58709172b3945b2078af8f8c0e6a54d36d52892",
+    "scripts/stage6_junction_candidates.py": "a8e6d346746e99cb6da788e66675272034af6c5c31e276c7d80010ec1264af20",
+    "scripts/stage6_parameter_inventory.py": "fb0dda2eb3602820cc7ff555f4ed21cc029d74eadc08dbd3df7e5280c0b1feac",
+    "scripts/stage6_preflight.py": "88fd0510be4a37103f2e3ab35ce9974378b2caebb500d7c7df97c2a73caeb814",
+    "scripts/stage6_seal_reference_bundles.py": "eb25867adfe7092432073c368aec5eb263fb8a06b2f7baef6989bca944753343",
+    "scripts/stage6_selection.py": "ce3ca014ab61960353f935f23140ee2a778ddd444b96acfd442a40410659ac3d",
+    "scripts/stage6_sign_protocol.py": "eac23f5087c4e65fc140a6062fbadbb0ba28aeb844ed67578b8cb466b9e3e531"
+  },
+  "declared_fold_test_exposure": {
+    "BBH": "main_blind_plant",
+    "BFS": "development_exposed",
+    "CH": "eligible_by_user_ruling"
+  },
+  "denominator_columns": [
+    "candidate_axis0",
+    "candidate_axis1",
+    "identity_axis0",
+    "identity_axis1",
+    "metric_chord",
+    "nonnegative_metric_chord",
+    "homologous_arc"
+  ],
+  "denominators": {
+    "BBH": [
+      16,
+      6,
+      4,
+      0,
+      0,
+      0,
+      3
+    ],
+    "BFS": [
+      46,
+      0,
+      31,
+      0,
+      25,
+      22,
+      9
+    ],
+    "CH": [
+      59,
+      0,
+      43,
+      0,
+      27,
+      25,
+      10
+    ]
+  },
+  "fail_codes": [
+    "rgb_missing",
+    "unsigned_protocol",
+    "hash_mismatch",
+    "bfs_replay_failed",
+    "stage08_fail",
+    "pose_fail",
+    "failed_fit_or_repeatability",
+    "scale_only_no_independent_pair",
+    "failed_independent_nominal_check",
+    "surface_b1_fail",
+    "surface_b2_fail",
+    "branch_unresolved",
+    "fixed_denom_missing",
+    "score_isolation_failed"
+  ],
+  "fold_roles": {
+    "fold_1": {
+      "dev_plant": "BFS",
+      "test_plant": "CH",
+      "val_plant": "BBH"
+    },
+    "fold_2": {
+      "dev_plant": "CH",
+      "test_plant": "BBH",
+      "val_plant": "BFS"
+    },
+    "fold_3": {
+      "dev_plant": "BBH",
+      "test_plant": "BFS",
+      "val_plant": "CH"
+    }
+  },
+  "formal_activation": "conditional_on_all_gates",
+  "geometry": {
+    "TJR_T3": "diagnostic_only",
+    "automatic_prompt_scans": 30,
+    "board_checks_mm": {
+      "B-D": 32.0,
+      "B-E": 45.2548,
+      "D-E": 32.0
+    },
+    "branch_gate": "both compact silhouette-supported axes persist for >=25mm, opening with sampling tolerance",
+    "comparator": "B1",
+    "dual_track_geometry_allowed": false,
+    "heldout_policy": "immutable model map, localize held-out after fitting",
+    "inherited_prompt_scans": 12,
+    "primary": "B2",
+    "reference_table_access": "denied",
+    "slot_missing_rgb": [
+      "BBH_2025-06-26",
+      "CH_2025-07-12"
+    ]
+  },
+  "profiles": {
+    "bfs_frozen": {
+      "changes": 0,
+      "values": {}
+    },
+    "conservative": {
+      "changes": 3,
+      "values": {
+        "corners": 3,
+        "fragments": 5,
+        "spare": 0.26
+      }
+    },
+    "orientation": {
+      "changes": 4,
+      "values": {
+        "az_excess": 0.2,
+        "az_quadratic": 0.15,
+        "height": 0.58,
+        "horizontal": 0.16
+      }
+    },
+    "position": {
+      "changes": 4,
+      "values": {
+        "az_excess": 0.14,
+        "az_quadratic": 0.11,
+        "height": 0.72,
+        "horizontal": 0.22
+      }
+    },
+    "recall": {
+      "changes": 2,
+      "values": {
+        "corners": 2,
+        "fragments": 3,
+        "spare": 0.37
+      }
+    },
+    "reject_tighter": {
+      "changes": 1,
+      "values": {
+        "reject_bias": 0.2
+      }
+    },
+    "reject_wider": {
+      "changes": 1,
+      "values": {
+        "reject_bias": 0.28
+      }
+    }
+  },
+  "reference_bundle_manifests_sha256": {
+    "BBH": "1c53088d5327cece604b0d2835c3601d3e867eca678e6529a17e07ee488169bd",
+    "BFS": "54ef6dc02e79f57ee56067136963caf056a5da4d16daf8bed60814238da72fbb",
+    "CH": "11bcf6621dd63dfdd5d8951bde21cc35b0714f0a4aa62207e8b66029922e1a83"
+  },
+  "release": {
+    "E7_tolerance_mm": [
+      0.25,
+      0.5
+    ],
+    "caches_require": "all BFS regression gates",
+    "final_score_requires": "verified three-fold test prediction seal",
+    "score_worker": "plant-bundle only via sandbox-exec"
+  },
+  "revision": "v1",
+  "seeds": {
+    "COLMAP": 17,
+    "TJR": [
+      792,
+      793,
+      794
+    ],
+    "axis": 58051,
+    "board_normalized": 793
+  },
+  "selection": {
+    "fixed_comparator_mm": [
+      2.5,
+      3.5
+    ],
+    "n_identity_min": 4,
+    "n_metric_min": 10,
+    "tau_rule": "dev+val qualified calibrations only. e_check=max absolute reserved check error. e_rep=35mm times max absolute quadrant relative error. u95=inclusive linear 95th percentile of hypot(e_check,e_rep). strict_node=max(2.5, ceil(2*1.96*u95)/2); strict_delta=max(2.5, ceil(2*sqrt(2)*1.96*u95)/2); wide=max(3.5,strict+1).",
+    "tie_break": [
+      "dev_strict_metric_then_edge_F1_or_edge_F1_only",
+      "bfs_frozen",
+      "fewest_changes",
+      "profile_id"
+    ],
+    "val_identity": [
+      "edge_F1",
+      "node_F1"
+    ],
+    "val_metric": [
+      "strict_metric_success_rate",
+      "edge_F1",
+      "node_F1"
+    ]
+  },
+  "signature_scope": "approved prediction, BFS gates, aggregate profile selection and E2 scorer; E1/E7 test runners remain gated pending their executable interfaces",
+  "signed_at": "2026-12-07T14:11:05.372678+08:00",
+  "status": "signed"
+}

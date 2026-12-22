@@ -1,0 +1,18 @@
+{
+  "version": "06-reference-v2-rooted-tree-txt-fallback",
+  "aabb_tolerance_mm": 0.00001,
+  "min_leaf_votes": 28,
+  "max_leaf_query_mm": 2.0,
+  "max_junction_offset_mm": 2.0,
+  "gap_cost": 0.30,
+  "max_agreement_cost": 0.30,
+  "min_two_way_margin": 0.045,
+  "review_seed": "pgt-06-20261202-v2",
+  "review_windows_per_stratum_per_plant": 2,
+  "review_background_windows_per_plant": 2,
+  "enable_rooted_stem_tree": true,
+  "enable_txt_semantic_fallback": true,
+  "stalk_attach_max_mm": 15.0,
+  "leaf_to_stalk_max_mm": 12.0,
+  "fallback_stem_gap_max_mm": 5.0
+}

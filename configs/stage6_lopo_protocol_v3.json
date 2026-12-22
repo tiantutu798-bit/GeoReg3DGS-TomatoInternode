@@ -1,0 +1,337 @@
+{
+  "bfs_gates": {
+    "A": {
+      "absolute_transform_tolerance": 1e-09,
+      "qualification": "all 11 independent nominal pass"
+    },
+    "B": {
+      "COLMAP_threads": 3,
+      "OpenMVS_crop_to_roi": 0,
+      "max_scale_relative": 0.005,
+      "min_metric_vertices": 50,
+      "raw_start": true,
+      "same_registered_modeling_view_set": true,
+      "scan": "BFS_2025-05-27",
+      "stages": [
+        "08",
+        "09",
+        "10",
+        "12",
+        "08b",
+        "12_metric",
+        "13_fit1600",
+        "13_fit2600",
+        "13_holdout_prepare",
+        "13_holdout_evaluate",
+        "13_fuse"
+      ],
+      "symmetric_median_nearest_mm": 0.5
+    },
+    "C": {
+      "candidate_pairs": 22,
+      "match_requirement": "byte equality of nodes and edges, and v7.3 match CSVs",
+      "new_forks_in_BFS": 0
+    }
+  },
+  "bfs_reference": {
+    "corners": 2,
+    "fragments": 4,
+    "ita_weights": {
+      "az_excess": 0.17,
+      "az_quadratic": 0.13,
+      "edge_change": 0.17,
+      "height": 0.65,
+      "horizontal": 0.19,
+      "reject_bias": 0.24,
+      "reject_slope": 0.72,
+      "salience": 0.17
+    },
+    "near_windows_mm": [
+      3.3,
+      5.0
+    ],
+    "spare": 0.31
+  },
+  "code_and_input_sha256": {
+    "<TOMATO_EXP_ROOT>/实验/configs/stage5_pcc_preregistration_20261207_v4.json": "92de984fc1be2e50c3e5057053bc15d154af781157fe5d00a51af08c96a9cebc",
+    "<TOMATO_EXP_ROOT>/实验/logs/20261208_stage6_lopo_v3/runtime/lpips/lpips/weights/v0.1/alex.pth": "df73285e35b22355a2df87cdb6b70b343713b667eddbda73e1977e0c860835c0",
+    "<TOMATO_EXP_ROOT>/实验/logs/20261208_stage6_lopo_v3/runtime/torch/hub/checkpoints/alexnet-owt-7be5be79.pth": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "<TOMATO_EXP_ROOT>/实验/results/31/20261205_stage5_pcc_bfs_reference_screen/bfs_reference_screen.json": "b033ca3586b0583530fd9fb77e583972fcae0c939ebaad122a9f279211828897",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_auto_mask_prompts.py": "ae7f7231b82dadc60a1cb83938a2d0e5b88d0531c3c1e954765fa9e77cc74053",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_bifurcation_controls.py": "71c619037ccbd8abd2a063f5910ecced732b75034923108ede64c2613d66e320",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_board_scale.py": "08aaa8d98e55e70f2231a843dc9b6a32a64c68784ca2c27258c78b4ad8457cb2",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_cache.py": "6c870dc33c7b5171208899bac0b7dbe482858424169bf5698c930521d5a74332",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_closeout.py": "8b25a18fe300ba1e0d52e1c5a47ea088c100db4f37d1b01d5906ef7a3f28db8e",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_e1.py": "f7a4b81b716aad46c5d0713412893322cbc07beaf4ac4a0f1f0f8b246600463e",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_execution.py": "f6339539911cdaf9100773960721768b2bb5319ba3be1247a40da051ddf4d2d6",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_final_scoring.py": "d2ac1ed013c90fedc5024aaa17ab5136f1019ceaf2048ade35b7f3e12bb8ef46",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_fold_tuning.py": "7e3407da2f217065ae05f5eb98d75a9edd79e4ce70a79f407c09d5b96fd96883",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_gaussians.py": "bfc3e91a20882340cf90e3a28a0f0fe861f67885a89ee6d9dd7cd64ed3507594",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_ita.py": "d7184873284332e2e953cfa9bad1da935ea4f45423274130e69f281ab0f1c7aa",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_junction_candidates.py": "0fbaf0c9b1820d2f6cf18d0bf55c958d15bec08d4e1ba33cc5a640eb8fe58d80",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_junctions_v76_safe.py": "0912bc2a30839eefe483061b194d8e0ff32f3369afb51481fc37393c016ca317",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_pcc_e7.py": "e91606b0f2b6f972a2d96b5bbabc6e6397e38fb0c89222fe4d29a79c25968d42",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_test_predictions.py": "2b9aaf82706e781bcabc894ed857d15d247380860852e273a320c9e6491c3538",
+    "<TOMATO_EXP_ROOT>/实验/scripts/stage6_v3_train_repairs.py": "05d52fc2401233a6c41d6922db2c04ea52648b64327f47ed1fac0c7ee22e8429"
+  },
+  "declared_fold_test_exposure": {
+    "BBH": "main_blind_plant",
+    "BFS": "development_exposed",
+    "CH": "eligible_by_user_ruling"
+  },
+  "denominator_columns": [
+    "candidate_axis0",
+    "candidate_axis1",
+    "identity_axis0",
+    "identity_axis1",
+    "metric_chord",
+    "nonnegative_metric_chord",
+    "homologous_arc"
+  ],
+  "denominators": {
+    "BBH": [
+      16,
+      6,
+      4,
+      0,
+      0,
+      0,
+      3
+    ],
+    "BFS": [
+      46,
+      0,
+      31,
+      0,
+      25,
+      22,
+      9
+    ],
+    "CH": [
+      59,
+      0,
+      43,
+      0,
+      27,
+      25,
+      10
+    ]
+  },
+  "dual_control_sha256": "dbf5275974fa7d07e173f988b5b23b5737da08e1079174fe9bca1cd7dab1bce0",
+  "fail_codes": [
+    "rgb_missing",
+    "unsigned_protocol",
+    "hash_mismatch",
+    "bfs_replay_failed",
+    "stage08_fail",
+    "pose_fail",
+    "failed_fit_or_repeatability",
+    "scale_only_no_independent_pair",
+    "failed_independent_nominal_check",
+    "surface_b1_fail",
+    "surface_b2_fail",
+    "branch_unresolved",
+    "fixed_denom_missing",
+    "score_isolation_failed"
+  ],
+  "fold_roles": {
+    "fold_1": {
+      "dev_plant": "BFS",
+      "test_plant": "CH",
+      "val_plant": "BBH"
+    },
+    "fold_2": {
+      "dev_plant": "CH",
+      "test_plant": "BBH",
+      "val_plant": "BFS"
+    },
+    "fold_3": {
+      "dev_plant": "BBH",
+      "test_plant": "BFS",
+      "val_plant": "CH"
+    }
+  },
+  "formal_activation": "Isolated dev/val selection, then all E1/E2/E7 test predictions sealed before unified scoring",
+  "geometry": {
+    "TJR_T3": "diagnostic_only",
+    "additional_donor": "nearest earlier independently qualified scan donors of the same plant",
+    "additional_donor_max": 2,
+    "automatic_prompt": "fixed modeling stack, lighting-adjusted gray Q90–Q10 >=8, printed-dot support and 48% board occupancy",
+    "automatic_prompt_scans": 30,
+    "board_checks_mm": {
+      "B-D": 32.0,
+      "B-E": 45.2548,
+      "D-E": 32.0
+    },
+    "branch_gate": "both compact silhouette-supported axes persist for >=25mm, opening with sampling tolerance",
+    "colmap_threads": 3,
+    "comparator": "B1",
+    "dual_track_geometry_allowed": false,
+    "heldout_policy": "immutable model map, localize held-out after fitting",
+    "inherited_prompt_scans": 12,
+    "openmvs": {
+      "densify_crop_to_roi": 0,
+      "downstream_foreground": "unchanged physical millimetre filter and multi-view mask votes",
+      "mesh_crop_to_roi": 0,
+      "plant_scope": [
+        "BFS",
+        "BBH",
+        "CH"
+      ]
+    },
+    "primary": "B2",
+    "qualification": {
+      "B2_max_median_depth_error_mm": 1.75,
+      "B2_min_azimuth_bins": 5,
+      "B2_min_fused_vertices": 50
+    },
+    "reference_table_access": "denied",
+    "slot_missing_rgb": [
+      "BBH_2025-06-26",
+      "CH_2025-07-12"
+    ]
+  },
+  "inputs_verified": {
+    "BFS_archived_scoring_rows_equal": 3654,
+    "old_batches": {
+      "20261207_stage6_lopo_cache_and_blind": {
+        "files_verified": 2179,
+        "manifest_sha256": "9c92c17feb4f0bc35198ebae2727579075b9d44ecf73071e580bbc270e13692f"
+      },
+      "20261207_stage6_lopo_startup": {
+        "files_verified": 26,
+        "manifest_sha256": "2578ddf13b38921c695672a52af77f5e62cd2ff5b3f1257a4adc4717f3810b7b"
+      }
+    },
+    "reference_bundles": {
+      "BBH": {
+        "files_verified": 35,
+        "manifest_sha256": "1c53088d5327cece604b0d2835c3601d3e867eca678e6529a17e07ee488169bd"
+      },
+      "BFS": {
+        "files_verified": 45,
+        "manifest_sha256": "54ef6dc02e79f57ee56067136963caf056a5da4d16daf8bed60814238da72fbb"
+      },
+      "CH": {
+        "files_verified": 37,
+        "manifest_sha256": "11bcf6621dd63dfdd5d8951bde21cc35b0714f0a4aa62207e8b66029922e1a83"
+      }
+    }
+  },
+  "parent_cache_sha256": "4239911b4ec0eb435f31f7da3b32d0e47d45fd5c2ea5909bfb1c0fd42f1e0bc4",
+  "parent_protocol_sha256": "b246baefafa74cd187b66d7393308b877c3d476dd6e7b55bb2e0f435605d33ec",
+  "profiles": {
+    "bfs_frozen": {
+      "changes": 0,
+      "values": {}
+    },
+    "conservative": {
+      "changes": 3,
+      "values": {
+        "corners": 3,
+        "fragments": 5,
+        "spare": 0.26
+      }
+    },
+    "orientation": {
+      "changes": 4,
+      "values": {
+        "az_excess": 0.2,
+        "az_quadratic": 0.15,
+        "height": 0.58,
+        "horizontal": 0.16
+      }
+    },
+    "position": {
+      "changes": 4,
+      "values": {
+        "az_excess": 0.14,
+        "az_quadratic": 0.11,
+        "height": 0.72,
+        "horizontal": 0.22
+      }
+    },
+    "recall": {
+      "changes": 2,
+      "values": {
+        "corners": 2,
+        "fragments": 3,
+        "spare": 0.37
+      }
+    },
+    "reject_tighter": {
+      "changes": 1,
+      "values": {
+        "reject_bias": 0.2
+      }
+    },
+    "reject_wider": {
+      "changes": 1,
+      "values": {
+        "reject_bias": 0.28
+      }
+    }
+  },
+  "prompt_sha256": "50253389a4bfb33d15491e021c5bdb4582a3b088928a2de463c6b608581ae3b1",
+  "reference_bundle_manifests_sha256": {
+    "BBH": "1c53088d5327cece604b0d2835c3601d3e867eca678e6529a17e07ee488169bd",
+    "BFS": "54ef6dc02e79f57ee56067136963caf056a5da4d16daf8bed60814238da72fbb",
+    "CH": "11bcf6621dd63dfdd5d8951bde21cc35b0714f0a4aa62207e8b66029922e1a83"
+  },
+  "release": {
+    "E7_tolerance_mm": [
+      0.25,
+      0.5
+    ],
+    "caches_require": "all BFS regression gates",
+    "final_score_requires": "verified three-fold v2 test prediction seal",
+    "score_worker": "plant-bundle only via sandbox-exec",
+    "selection_gate": "sealed v2 shared geometry",
+    "step3_fail_action": "stop at first failed gate; no new-plant geometry"
+  },
+  "repair_constraints": {
+    "regression_surface_mm": 0.5,
+    "repeatability_percent": 1.0,
+    "scale_mm": 1.0,
+    "triangulation_min_views": 5,
+    "triangulation_px": 2.7
+  },
+  "revision": "v3",
+  "seeds": {
+    "COLMAP": 17,
+    "TJR": [
+      792,
+      793,
+      794
+    ],
+    "axis": 58051,
+    "board_normalized": 793
+  },
+  "selection": {
+    "fixed_comparator_mm": [
+      2.5,
+      3.5
+    ],
+    "n_identity_min": 4,
+    "n_metric_min": 10,
+    "tau_rule": "dev+val qualified calibrations only. e_check=max absolute reserved check error. e_rep=35mm times max absolute quadrant relative error. u95=inclusive linear 95th percentile of hypot(e_check,e_rep). strict_node=max(2.5, ceil(2*1.96*u95)/2); strict_delta=max(2.5, ceil(2*sqrt(2)*1.96*u95)/2); wide=max(3.5,strict+1).",
+    "tie_break": [
+      "dev_strict_metric_then_edge_F1_or_edge_F1_only",
+      "bfs_frozen",
+      "fewest_changes",
+      "profile_id"
+    ],
+    "val_identity": [
+      "edge_F1",
+      "node_F1"
+    ],
+    "val_metric": [
+      "strict_metric_success_rate",
+      "edge_F1",
+      "node_F1"
+    ]
+  },
+  "signature_scope": "v2 cache and BFS release logic, seven-profile rules and score isolation; formal E1/E7 prediction interfaces require their verified execution before final seal",
+  "signed_at": "2026-12-08T14:25:44.441025+08:00",
+  "status": "signed"
+}

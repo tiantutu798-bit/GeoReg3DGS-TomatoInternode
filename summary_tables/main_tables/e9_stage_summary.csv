@@ -1,0 +1,8 @@
+stage,registered_logs_or_runs,rows_with_recorded_elapsed,total_observed_command_seconds,peak_rss_bytes,peak_memory_footprint_bytes,max_swap_peak_sample_bytes,max_recorded_swap_endpoint_bytes,disk_n_observed,blocked,not_run,v2_observed_worker_seconds,v2_worker_n,v2_nonzero_exit_n,v2_peak_rss_bytes,v2_peak_footprint_bytes,v2_swap_peak_bytes,v2_recorded_worker_disk_increment_bytes
+1,24,19,142.039,not_logged,not_logged,not_logged,not_logged,0,0,0,,,,,,,
+2,426,24,758.785,not_logged,not_logged,not_logged,not_logged,0,0,0,,,,,,,
+3,1573,1539,1022.3562945870581,not_logged,not_logged,not_logged,not_logged,0,0,0,,,,,,,
+4,133,133,50552.40641970271,1017888768.0,2768209696.0,not_logged,not_logged,0,0,0,,,,,,,
+5,36,36,4282.692471495247,549044224.0,not_logged,1236994621.0,1236994621,0,0,0,,,,,,,
+6,2207,2203,99077.685,2759262208.0,8072627544.0,not_logged,2467886531,889,2,0,,,,,,,
+7,37,36,2614.158,1242480640.0,1325155696.0,946014781.0,946014781,35,0,1,824.678,9,2,836419584.0,237618664.0,946014781.0,123428864

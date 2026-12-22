@@ -1,0 +1,146 @@
+{
+  "batch": "20261206_stage4_tjr_bfs_v2_6_g4c_fix",
+  "level": "有条件收口（工程验收通过）",
+  "stage4_qualified": false,
+  "engineering_qualified": true,
+  "gates": {
+    "G4-a": true,
+    "G4-b": true,
+    "G4-c": false,
+    "G4-d": true,
+    "G4-e": true
+  },
+  "mechanism": {
+    "passed": false,
+    "checks": {
+      "strict_improvement_vs_T1_T2_T4": false,
+      "three_seed_stability": true,
+      "active_windows_no_regression": false,
+      "R4_association_gain": false,
+      "zero_main_wrong_merges": false,
+      "negative_controls_pass": false,
+      "holdout_psnr_pass": true
+    },
+    "qualified_windows": [
+      "06-12→06-17",
+      "06-20→06-24",
+      "06-24→06-26",
+      "06-26→07-16"
+    ],
+    "T3_minus_T2_location_mm": -0.4762830684889927,
+    "comparisons": {
+      "T1": true,
+      "T2": true,
+      "T4": false
+    },
+    "three_seed_means": {
+      "T2": {
+        "reachable_25": 2.6666666666666665,
+        "reachable_35": 4.333333333333333,
+        "localization_mae_mm": 5.896137646433434,
+        "active_mae_mm": 2.7657176773200187
+      },
+      "T3": {
+        "reachable_25": 2.6666666666666665,
+        "reachable_35": 4.666666666666667,
+        "localization_mae_mm": 5.810241440511533,
+        "active_mae_mm": 2.8608689796636133
+      },
+      "T4": {
+        "reachable_25": 3,
+        "reachable_35": 4.333333333333333,
+        "localization_mae_mm": 5.87264129625533,
+        "active_mae_mm": 2.9772362782128576
+      }
+    },
+    "association_vs": {
+      "T1": false,
+      "T2": false
+    },
+    "pooled_reach": {
+      "T1": {
+        "2.5": 1,
+        "3.5": 2
+      },
+      "T2": {
+        "2.5": 3,
+        "3.5": 4
+      },
+      "T3": {
+        "2.5": 2,
+        "3.5": 3
+      },
+      "T4": {
+        "2.5": 2,
+        "3.5": 4
+      }
+    },
+    "pooled_locations_passed": false,
+    "pooled_reach_passed": false,
+    "per_window_location_regressions": [
+      {
+        "comparator": "T4",
+        "window": "06-24→06-26",
+        "tau_mm": 2.5,
+        "location_delta_mm": 0.39334734020177864,
+        "t3_reach": 2,
+        "comparator_reach": 2
+      },
+      {
+        "comparator": "T4",
+        "window": "06-24→06-26",
+        "tau_mm": 3.5,
+        "location_delta_mm": 0.39334734020177864,
+        "t3_reach": 2,
+        "comparator_reach": 2
+      }
+    ],
+    "negative_control_totals": {
+      "T1": {
+        "node_links": 9,
+        "edge_links": 4
+      },
+      "T3": {
+        "node_links": 9,
+        "edge_links": 5
+      }
+    },
+    "negative_control_per_window_passed": false
+  },
+  "supervised_links": 48,
+  "replay_exact_dates": 11,
+  "pcc": {
+    "started": false,
+    "authorized": false,
+    "upstream": {
+      "geometry": "configs/phase2_bfs_v7_7_frozen.json",
+      "identity": "configs/stage3_bfs_ita_v7_3_frozen.json"
+    },
+    "hashes": {
+      "geometry": "8ce44b33ba9358a9ca13c46b398fcff6faccd629877b30b717fe12ad8e2181aa",
+      "identity": "7f57d25bea98014fa53f2fa528b46a6ee8b4ffa0c42da68339557292e20b0c5d"
+    },
+    "e8_ablation_candidate": "results/26/20261206_stage4_tjr_bfs_v2_6_g4c_fix/associations/raw/T3/792/candidates_frozen.json",
+    "e8_geometry_sha256": "93241ea3fe601ba46984aec1eaf66ce3393fc0533dd5eb8892ea165358854088",
+    "e8_main_qualified": false,
+    "e8_engineering_gates_passed": true,
+    "dual_track_geometry_allowed": false
+  },
+  "resource_combined_wall_saved": 0.5677128612433643,
+  "oracle_main_excluded": true,
+  "scope_limitations": [
+    "BFS 正窗无双侧真实同枝邻位一对一替换，移交后续 E6 第32/33A项。镜像仅验证方向效应。"
+  ],
+  "independent_replay_dates": 6,
+  "frozen_replay_dates": 5,
+  "gradient_verification": {
+    "passed": 32,
+    "tested": 32,
+    "original_mps_passed": 29,
+    "method_addendum": "logs/20261206_stage4_tjr_bfs_v2_6_g4c_fix/g4b_numerical_method_addendum.json"
+  },
+  "created": "2026-12-06T19:49:23.012215+08:00",
+  "preregistration_sha256": "4d5333622e8eadb739a92bcf8a9783d999df016db05e23cfb3b06522c1ca088a",
+  "signature_sha256": "36edc2756babfe00b64141f09c27ab328db3be9dcf153eb4e357d596c26facfb",
+  "validation_sha256": "38f2dc6421c5332c7cb0b6640dbf8ada3aa2b464418ba66150ea26f5e0a4ba14"
+}

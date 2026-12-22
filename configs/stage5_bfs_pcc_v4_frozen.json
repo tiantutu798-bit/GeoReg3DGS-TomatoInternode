@@ -1,0 +1,75 @@
+{
+  "batch": "20261207_stage5_pcc_formal_v4",
+  "signed_at": "2026-12-07T01:43:05.259066+08:00",
+  "status": "stage5_mechanism_sealed",
+  "scope": {
+    "mechanism": "E6 on independent synthetic coordinate and TJR render fixtures",
+    "real_prediction": "BFS development only",
+    "real_end_to_end_arc": "0/9, N/A",
+    "LOPO": "folds not activated"
+  },
+  "thresholds": {
+    "coordinate_delta_S_mm": 0.25,
+    "coordinate_delta_Q_mm": 0.25,
+    "relative_extension_error": 0.05,
+    "stress_and_render_delta_S_mm": 0.5,
+    "sensitivity_mm": 1.0,
+    "wrong_identity_full": 0,
+    "severe_occlusion_status": "rejected",
+    "partial_occlusion_status": "local_only",
+    "pure_bend_requires_negative_true_delta_D": true
+  },
+  "eligible_branches": {
+    "B1": "comparison",
+    "B2": "BFS_primary_development"
+  },
+  "stage4_contract_sha256": "6ecd98c153374b900ce810949217894cf6b1287bda5e32652caadc4b6a7661e9",
+  "v2_archive_sha256": "076240df19dcdd34aa457f770c549d1b7cf2d1ba1e86734198bd5d8f6ff2aa85",
+  "v3_archive_sha256": "bdbefd43eeff5896dac20f98bc660d0d8cb74bc1083dc975e1f370b0230f60b1",
+  "input_independence": "v4 seeds disjoint from frozen v2/v3 ranges and actual seeds",
+  "shader_env_and_code_custody": "Closes against the v4 mechanism contract and the stage4 sealed trainer",
+  "inherited_core_validation": {
+    "v2_files": 11,
+    "modules": [
+      {
+        "module": "centerline",
+        "only_import_renames": true,
+        "v2_sha256": "4f65462a4d4be649ddfa0c34895d619c96e61b24570ecf64e3703925257708d1",
+        "v3_sha256": "4f65462a4d4be649ddfa0c34895d619c96e61b24570ecf64e3703925257708d1",
+        "v4_sha256": "4f65462a4d4be649ddfa0c34895d619c96e61b24570ecf64e3703925257708d1"
+      },
+      {
+        "module": "prediction",
+        "only_import_renames": true,
+        "v2_sha256": "c54c4446da382f5e665b44714072e73c95630241313ba718b59a9fcc00ee8009",
+        "v3_sha256": "410e4c74ab450017ad96d5b622ab3430529ee41f1dd3ee22a2466092d46fbcb7",
+        "v4_sha256": "a5573c59b863d752edb141aaac7b9138c9bc30c7ebeaa086a72efe275183671d"
+      },
+      {
+        "module": "treeqsm_adapter",
+        "only_import_renames": true,
+        "v2_sha256": "131c0638bb3fe1060216d03202b2ec5c545ceb42f0960edd192c4c2f47e3b12c",
+        "v3_sha256": "c537448dd390ce5a13e39033f891638c53676117163b807e5055bec686b3d542",
+        "v4_sha256": "557876146e333cc5be3ee15d1207f66b95400bad7f52bb2d68fc1d19f80c4ba6"
+      },
+      {
+        "module": "mechanism",
+        "only_import_renames": true,
+        "v2_sha256": "e490208e8e63b51218ed3cbe5bebdcc918793bb259d94a8a4e2101235031a396",
+        "v3_sha256": "dcb966ab1243f0515a02d6f94979896c4c0b6132f15c64824eb83812bbb71fc6",
+        "v4_sha256": "7d5d2ad80f754ce10c0ab8f6d452e8af7ed0fedc575ae04cf1ff93fd625d16a5"
+      }
+    ],
+    "support_parameters_unchanged": true,
+    "criteria_unchanged": true
+  },
+  "records_sha256": {
+    "configs/stage5_pcc_preregistration_20261207_v4.json": "92de984fc1be2e50c3e5057053bc15d154af781157fe5d00a51af08c96a9cebc",
+    "configs/stage5_pcc_mechanism_e6_frozen_v4_20261207.json": "66a39b503017617e49588f367b6abddb60df1a5d9770bc0d280b0600f46dfb33",
+    "configs/stage5_pcc_3fold_lopo_manifest_v4_20261207.json": "2ce9f1f194eca7d76f8d86ba2f34fd9b14746dbfec4542888f986f05460c6a57",
+    "results/33A/20261207_stage5_pcc_formal_v4/formal_e6_acceptance.json": "769c6e3b8ff958bdbea0a3485ee1537fb46a5ce093a9524a8d48a8a2c2d0b3cf",
+    "results/28/20261207_stage5_pcc_formal_v4/prediction_statistics.json": "78ce509fce9601ff8f1200b8a92c44ed5b35d92f604c6c5031e03b2407a2f037",
+    "results/31/20261207_stage5_pcc_formal_v4/isolation_and_provenance.json": "1819eecea0d5a007ddb4288be44119a831e4ddd52c7b727ae218da6a16da18bc",
+    "logs/20261207_stage5_pcc_formal_v4/protected_diff_v4.json": "fc0bf7c9a2d064d93bd92788cf0a924adcc922cade42b39522c4e7dd5eb30db6"
+  }
+}

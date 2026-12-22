@@ -1,0 +1,4 @@
+﻿fold_id,dev_plant,val_plant,test_plant,shared_unsupervised_cache_allowed,isolated_components
+fold_1,BFS,BBH,CH,1,node_classifier;candidate_thresholds;ita_weights;tau_node;tau_delta
+fold_2,CH,BFS,BBH,1,node_classifier;candidate_thresholds;ita_weights;tau_node;tau_delta
+fold_3,BBH,CH,BFS,1,node_classifier;candidate_thresholds;ita_weights;tau_node;tau_delta
