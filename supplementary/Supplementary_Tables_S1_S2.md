@@ -4,9 +4,11 @@
 
 **Target Journal:** *Computers and Electronics in Agriculture* (Elsevier)
 
-**Authors:** Jiadong Tianᵃ, Jian Fangᵃ, Ruixi Wangᵃ, Dandan Zhouᵃ, Jiayu Maoᵃ, Yane Duanᵃ,\*, Nengfu Xieᵇ,\*
+**Authors:** Jiadong Tian<sup>a,1</sup>, Ruixi Wang<sup>a,1</sup>, Jian Fang<sup>a,1</sup>, Dandan Zhou<sup>a</sup>, Jiayu Mao<sup>a</sup>, Yane Duan<sup>a,*</sup>, Nengfu Xie<sup>b,*</sup>
 
-**Affiliations:** ᵃ College of Intelligent Science and Engineering, Beijing University of Agriculture, Beijing 102206, China; ᵇ Agricultural Information Institute, Chinese Academy of Agricultural Sciences, Beijing 100081, China
+**Affiliations:** <sup>a</sup> College of Intelligent Science and Engineering, Beijing University of Agriculture, Beijing 102206, China; <sup>b</sup> Agricultural Information Institute, Chinese Academy of Agricultural Sciences, Beijing 100081, China
+
+**Equal Contribution:** <sup>1</sup> These authors contributed equally to this work.
 
 **Corresponding Authors:** Yane Duan (E-mail: 20027712@bua.edu.cn); Nengfu Xie (E-mail: xienengfu@caas.cn)
 

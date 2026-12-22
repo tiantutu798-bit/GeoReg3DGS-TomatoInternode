@@ -3,9 +3,10 @@
 > **Official Code, Frozen Protocols, Cross-Date Reference Ledgers, Summary Tables, and Figure Scripts**  
 > Prepared for submission to ***Computers and Electronics in Agriculture*** (Elsevier) — Research Data Policy **Option C**
 
-**Authors:** Jiadong Tian<sup>a</sup>, Jian Fang<sup>a</sup>, Ruixi Wang<sup>a</sup>, Dandan Zhou<sup>a</sup>, Jiayu Mao<sup>a</sup>, Yane Duan<sup>a,*</sup>, Nengfu Xie<sup>b,*</sup>  
+**Authors:** Jiadong Tian<sup>a,1</sup>, Ruixi Wang<sup>a,1</sup>, Jian Fang<sup>a,1</sup>, Dandan Zhou<sup>a</sup>, Jiayu Mao<sup>a</sup>, Yane Duan<sup>a,*</sup>, Nengfu Xie<sup>b,*</sup>  
 <sup>a</sup> College of Intelligent Science and Engineering, Beijing University of Agriculture, Beijing 102206, China  
 <sup>b</sup> Agricultural Information Institute, Chinese Academy of Agricultural Sciences, Beijing 100081, China  
+<sup>1</sup> These authors contributed equally to this work.  
 <sup>*</sup> Corresponding authors: Yane Duan (`20027712@bua.edu.cn`), Nengfu Xie (`xienengfu@caas.cn`)
 
 ---
@@ -82,7 +83,13 @@ All raw multi-view RGB images, third-party point clouds, and original public org
 
 ---
 
-## 5. License & Citation
+## 5. Acknowledgements & Funding
+
+This work was supported by the project "Agricultural Meteorological Data Collection and Processing" (Grant No. 202401054) and the project "Data Compliance and Security Protection Capability Research" (Grant No. (2024)00033). We thank the TomatoPGT, TomatoWUR, and Pheno4D teams for publicly releasing the multi-view tomato datasets used in this study, and the open-source community for maintaining COLMAP, OpenMVS, SAM 2, gsplat, TreeQSM, and SciPy.
+
+---
+
+## 6. License & Citation
 
 - **Source code & plotting scripts**: MIT License (see [LICENSE](LICENSE)).
 - **Derived cross-date reference ledgers, frozen configurations, and summary tables**: CC BY 4.0.
@@ -91,7 +98,7 @@ All raw multi-view RGB images, third-party point clouds, and original public org
 ```bibtex
 @article{Tian2026GeoReg3DGSTomatoInternode,
   title   = {Geometry-Regularized 3D Gaussian Splatting and Topological Decoupling for Dynamic Tomato Internode Measurement and Measurability Diagnostics},
-  author  = {Tian, Jiadong and Fang, Jian and Wang, Ruixi and Zhou, Dandan and Mao, Jiayu and Duan, Yane and Xie, Nengfu},
+  author  = {Tian, Jiadong and Wang, Ruixi and Fang, Jian and Zhou, Dandan and Mao, Jiayu and Duan, Yane and Xie, Nengfu},
   journal = {Computers and Electronics in Agriculture},
   year    = {2026},
   note    = {Manuscript submitted; code and reproducibility ledger available at https://github.com/tiantutu798-bit/GeoReg3DGS-TomatoInternode}
