@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, frozen protocols, cross-date reference ledger, or summary tables, please cite the accompanying manuscript."
-title: "Geometry-Regularized 3D Gaussian Splatting and Topological Decoupling for Dynamic Tomato Internode Measurement and Measurability Diagnostics"
+title: "Decoupling bending from elongation in occluded tomato stems: geometry-regularized 3D Gaussian splatting and bottleneck diagnostics"
 type: software
 authors:
   - family-names: "Tian"
@@ -28,12 +28,12 @@ authors:
     email: "xienengfu@caas.cn"
 repository-code: "https://github.com/tiantutu798-bit/GeoReg3DGS-TomatoInternode"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-22"
+version: "1.1.0"
+date-released: "2026-12-23"
 keywords:
   - tomato phenotyping
   - internode elongation
   - 3D Gaussian splatting
-  - rooted stem graph
+  - stem-graph tracking
   - bending-elongation decoupling
-  - bottleneck diagnostics
+  - measurability diagnostics

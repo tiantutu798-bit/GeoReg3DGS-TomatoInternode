@@ -1,0 +1,15 @@
+﻿method,status,reason,count
+WUR_Edge_Chord,full,,95
+Attachment_Chord_D,full,,95
+Published_Skeleton_Path,full,,95
+PC_Independent_Spline,full,,76
+PC_Azimuth_Balanced,full,,82
+PC_PCC_SingleDate,full,,82
+PC_TreeQSM_Stem,full,,95
+PC_Independent_Spline,rejected,insufficient_continuous_support,19
+PC_Azimuth_Balanced,rejected,insufficient_continuous_support,13
+PC_PCC_SingleDate,rejected,insufficient_continuous_support,13
+PCC_line_adaptive,full,,71
+PCC_line_fixed_scale,full,,73
+PCC_line_adaptive,rejected,insufficient_continuous_support,24
+PCC_line_fixed_scale,rejected,insufficient_continuous_support,22
