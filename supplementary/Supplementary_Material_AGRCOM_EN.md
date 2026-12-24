@@ -43,7 +43,7 @@
 
 ### Supplementary Table 1b. Exact accounting of the 7 scans excluded between 34 baseline-checked dates and 27 paired dates
 
-| Plant | Baseline-checked dates | Paired dates | Excluded scans (7 total) | Audit status in `reference_surface_error.csv` | Representative dates (paired / total) |
+| Plant | Baseline-checked dates | Paired dates | Excluded scans (7 total) | Audit status in per-fold `reference_surface_error_fold*.csv` | Representative dates (paired / total) |
 | :--- | :---: | :---: | :--- | :--- | :---: |
 | CH | 13 | 11 | 2025-06-10, 2025-06-17 | Both OpenMVS and GeoReg-3DGS failed multi-view reference alignment (`multiview_fallback_fail`) | 05-13, 06-24, 07-21 (3/3) |
 | BBH | 8 | 5 | 2025-06-12, 2025-06-17, 2025-06-20* | 06-12 and 06-17 failed alignment on both branches; 06-20 passed GeoReg-3DGS (`0.657 / 0.345 mm`) but failed OpenMVS; note 06-05 failed both baseline check and alignment | 05-22, 06-12, 07-08 (2/3) |
@@ -122,7 +122,7 @@ Binary arm code `AZS` toggles silhouette opacity loss $A$ ($L_\alpha$), depth su
 | 2025-07-21 ($N=258$) | `110` | 36/258 | 13.95 | 1.002 | 3.837 | 29.52 |
 | 2025-07-21 ($N=258$) | `111` | **39/258** | **15.12** | 1.008 | 3.786 | **30.75** |
 
-*Note:* Data extracted directly from `by_day.csv`. Every $2^3$ arm (`000` through `111`) is reported transparently so main effects of $A$, $Z$, and $S$ can be verified directly. Bold marks the best value among the eight 600-step factorial arms per date.
+*Note:* Data extracted directly from `bfs_1450_shared_stations_by_day.csv`. Every $2^3$ arm (`000` through `111`) is reported transparently so main effects of $A$, $Z$, and $S$ can be verified directly. Bold marks the best value among the eight 600-step factorial arms per date.
 
 ---
 
