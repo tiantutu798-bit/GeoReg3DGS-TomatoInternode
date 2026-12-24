@@ -3,7 +3,7 @@
 **Decoupling bending from elongation in occluded tomato stems: geometry-regularized 3D Gaussian splatting and bottleneck diagnostics**
 
 > **Target Journal**: *Agriculture Communications* (Elsevier / Beijing Academy of Agriculture and Forestry Sciences) — Research Data Policy **Option E** (Public Peer-Reviewable Deposit)  
-> **Authors**: Jiadong Tian<sup>1</sup>, Ruixi Wang<sup>1</sup>, Jian Fang<sup>1</sup>, Dandan Zhou, Jiayu Mao, Yane Duan<sup>*</sup>, Nengfu Xie<sup>*</sup>  
+> **Authors**: Jiadong Tian<sup>1</sup>, Jian Fang<sup>1</sup>, Dandan Zhou, Jiayu Mao, Ruixi Wang, Yane Duan<sup>*</sup>, Nengfu Xie<sup>*</sup>  
 > **Corresponding Contacts**: `20027712@bua.edu.cn` (Y. Duan); `xienengfu@caas.cn` (N. Xie)
 
 ---

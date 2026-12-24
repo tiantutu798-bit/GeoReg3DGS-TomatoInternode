@@ -4,7 +4,7 @@
 
 **Target Journal:** *Agriculture Communications* (Elsevier)
 
-**Authors:** Jiadong Tian<sup>a,1</sup>, Ruixi Wang<sup>a,1</sup>, Jian Fang<sup>a,1</sup>, Dandan Zhou<sup>a</sup>, Jiayu Mao<sup>a</sup>, Yane Duan<sup>a,*</sup>, Nengfu Xie<sup>b,*</sup>
+**Authors:** Jiadong Tian<sup>a,1</sup>, Jian Fang<sup>a,1</sup>, Dandan Zhou<sup>a</sup>, Jiayu Mao<sup>a</sup>, Ruixi Wang<sup>a</sup>, Yane Duan<sup>a,*</sup>, Nengfu Xie<sup>b,*</sup>
 
 **Affiliations:** <sup>a</sup> College of Intelligent Science and Engineering, Beijing University of Agriculture, Beijing 102206, China; <sup>b</sup> Agricultural Information Institute, Chinese Academy of Agricultural Sciences, Beijing 100081, China
 
