@@ -18,9 +18,9 @@
 
 - **Supplementary Table 1.** Dataset summary, 34-to-27 same-date pairing ledger, extended thin-stem circumferential metrics, frozen physical thresholds, and three-fold LOPO presets.
 - **Supplementary Table 2.** Complete 24-arm ($2^3$ full factorial × 3 developmental dates) short-budget loss ablation and full-budget baseline references on development plant BFS.
-- **Supplementary Table 3.** Local spherical junction refinement (TJR) three-seed exact localization records, seed-792 component ablations, and four-date equal-step continuation compute comparison on BFS.
-- **Supplementary Table 4.** Complete TomatoWUR v3 formal repair evaluation across all seven primary methods and two straight-line controls ($N = 95$ internodes, 14 plants), plus non-uniform axial growth material-slip ledger.
-- **Supplementary Table 5.** External cross-date leaf association generalization and skip-scan stress tests on Pheno4D (7 plants, 70 windows, 755 leaf links).
+- **Supplementary Table 3.** Complete TomatoWUR v3 formal repair evaluation across all seven primary methods and two straight-line controls ($N = 95$ internodes, 14 plants), plus non-uniform axial growth material-slip ledger (gradients G0/G1/G3/G4).
+- **Supplementary Table 4.** External cross-date leaf association generalization and skip-scan stress tests on Pheno4D (7 plants, 70 windows, 755 leaf links).
+- **Supplementary Table 5.** Local spherical junction refinement (TJR) three-seed exact localization records, seed-792 component ablations, and four-date equal-step continuation compute comparison on BFS.
 - **Supplementary Table 6.** Fixed-denominator six-stage sequential failure attribution ($N = 52$ metric-chord pairs), BFS semantic conditional diagnostics, single-plant learned front-end exploration, and 48-cell module-combination summary.
 - **Supplementary Algorithm 1.** Rooted partial-order joint node–internode topological association (ITA) procedure.
 - **Supplementary Fig. 1.** Local spherical junction refinement (TJR) visual convergence, localization ablation, and equal-step compute overhead on BFS.
@@ -126,40 +126,9 @@ Binary arm code `AZS` toggles silhouette opacity loss $A$ ($L_\alpha$), depth su
 
 ---
 
-## Supplementary Table 3. Local junction refinement (TJR) localization ablations, exact per-seed records, and compute comparison on BFS
+## Supplementary Table 3. Complete TomatoWUR v3 formal repair evaluation ($N = 95$, 14 plants) and non-uniform axial growth slip summary
 
-### Supplementary Table 3a. Three-seed exact records (5 decimals) and seed-792 component ablations
-
-| Experimental group | Seed / Scope | Matched (/69) | All-date MAE (mm) | 37 active-point MAE (mm) | Downstream ITA-Full node / edge F1 |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| GeoReg-Base (no refinement) | 792 (frozen) | 63 | 5.86071 | 2.95499 | 0.2083 / 0.0625 |
-| Local image-only fine-tuning | 792 | 63 | 5.86071 | 2.95499 | 0.2083 / 0.0625 |
-| TJR-Single | 792 / 793 / 794 | 62 / 62 / 63 | 6.34888 / 5.39312 / 5.94641 | 2.66098 / 2.69132 / 2.94485 | 0.2041/0.0000; 0.2449/0.0625; 0.2400/0.0625 |
-| **TJR-Single (3-seed mean ± SD)** | 3 seeds | 62–63 | 5.896 ± 0.480 | **2.766 ± 0.156** | 0.2297 / 0.0417 |
-| TJR-Temporal | 792 / 793 / 794 | 64 / 64 / 64 | 5.87260 / 5.74879 / 5.80934 | 2.97715 / 2.74626 / 2.85919 | 0.3529/0.1212; 0.2400/0.0625; 0.3529/0.1212 |
-| **TJR-Temporal (3-seed mean ± SD)** | 3 seeds | **64** | **5.810 ± 0.062** | 2.861 ± 0.115 | **0.3153 / 0.1016** |
-| TJR-Mirror control | 792 / 793 / 794 | 63 / 63 / 63 | 5.86214 / 5.93708 / 5.81870 | 2.95765 / 3.09741 / 2.87665 | 0.2692/0.0606; 0.3200/0.1212; 0.2800/0.1212 |
-| Ablation: Without temporal prior ($-L_t$) | Seed 792 | 63 | 5.856 | 2.947 | 0.3137 / 0.1212 |
-| Ablation: Without repulsion ($-L_{\mathrm{rep}}$) | Seed 792 | **64** | **5.708** | **2.670** | 0.3774 / **0.1765** |
-| Ablation: Without depth support ($-L_v$) | Seed 792 | 63 | 5.875 | 2.981 | 0.2449 / 0.0625 |
-| Ablation: Single-branch degradation | Seed 792 | 63 | 5.924 | 3.074 | **0.4074** / 0.1212 |
-| Ablation: Restored 2D ridge term | Seed 792 | **64** | 5.796 | 2.835 | 0.2041 / 0.0625 |
-
-### Supplementary Table 3b. Four-date 2,000-step equal-step serial continuation runtime and peak memory on BFS (2025)
-
-| BFS Date | Local sphere time (s) | Whole-plant time (s) | Time saved | Local peak memory (MiB) | Whole-plant peak memory (MiB) | Memory reduction |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| 06-12 | **288.3** | 581.4 | 50.4% | **1,873.7** | 2,593.7 | 27.8% |
-| 06-17 | **269.2** | 552.6 | 51.3% | **865.7** | 1,521.7 | 43.1% |
-| 06-20 | **290.0** | 775.5 | 62.6% | **977.7** | 1,777.7 | 45.0% |
-| 06-26 | **389.3** | 951.4 | 59.1% | **1,153.7** | 1,849.7 | 37.6% |
-| **Serial total (range)** | **1,236.7 (20.6 min)** | 2,860.8 (47.7 min) | **56.8%** | **865.7–1,873.7** | 1,521.7–2,593.7 | **27.8%–45.0%** |
-
----
-
-## Supplementary Table 4. Complete TomatoWUR v3 formal repair evaluation ($N = 95$, 14 plants) and non-uniform axial growth slip summary
-
-### Supplementary Table 4a. Complete TomatoWUR v3 formal repair evaluation
+### Supplementary Table 3a. Complete TomatoWUR v3 formal repair evaluation
 
 | Method | Measured / 95 (%) | Full MAE (mm) | Full RMSE (mm) | Full signed bias (mm) | Common $n$ vs. PCC | Paired $\Delta$MAE (PCC − method, mm) | Plant-clustered Bootstrap 95% CI (mm) | Plants improved / worsened |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -175,18 +144,18 @@ Binary arm code `AZS` toggles silhouette opacity loss $A$ ($L_\alpha$), depth su
 
 *Note:* Repaired skeletons across all 95 segments have median arc–chord excess 0.047 mm and maximum 0.888 mm (0/95 exceeding 1 mm). Excluding the 24 pilot internodes, `PC_PCC_SingleDate` maintains a consistent improvement over `PC_Independent_Spline` across the remaining 54 shared segments (MAE 3.128 vs. 3.374 mm, $\Delta = -0.246\text{ mm}$, 95% CI [−0.424, −0.073] mm, 12/14 plants improved). Among the 13 abstained segments, 11 failed gap gating due to one-sided circumferential voids (112/204 stations rejected for angular deficit, 3 for center instability) and 2 ultra-short segments left zero internal stations after transition zones.
 
-### Supplementary Table 4b. Non-uniform axial growth simulation decoupling geometric fitting error from tissue material slip (432 runs)
+### Supplementary Table 3b. Non-uniform axial growth simulation decoupling geometric fitting error from tissue material slip (108 cases per gradient, 432 runs total)
 
-| Axial growth gradient | Full-length runs ($n=27$) material slip (mm) | Full-length total MAE (mm) | Partial-interval runs ($n=81$) geometric fit error (mm) | Partial-interval tissue material slip (mm) | Extrapolation verdict |
+| Axial growth gradient (Fig. 1d code) | Full-length runs ($n=27$) material slip (mm) | Full-length total MAE (mm) | Partial-interval runs ($n=81$) geometric fit error (mm) | Partial-interval tissue material slip (mm) | Extrapolation verdict |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| Uniform growth | 0.000 | 0.00017 | 0.0245 | 0.000 | Safe only when uniform known |
-| Linear axial gradient | 0.000 | 0.00017 | 0.0245 | 0.400 | Partial extrapolation prohibited |
-| Basal-half fixed | 0.000 | 0.00017 | 0.0245 | 0.766 | Partial extrapolation prohibited |
-| Basal-three-quarters fixed | 0.000 | 0.00017 | 0.0245 | 1.119 | Partial extrapolation prohibited |
+| Uniform growth (G0) | 0.000 | 0.00017 | 0.0245 | 0.000 | Safe only when uniform known |
+| Linear axial gradient (G1) | 0.000 | 0.00017 | 0.0245 | 0.400 | Partial extrapolation prohibited |
+| Basal-half fixed (G3) | 0.000 | 0.00017 | 0.0245 | 0.766 | Partial extrapolation prohibited |
+| Basal-three-quarters fixed (G4) | 0.000 | 0.00017 | 0.0245 | 1.119 | Partial extrapolation prohibited |
 
 ---
 
-## Supplementary Table 5. External cross-date leaf association generalization and skip-scan stress tests on Pheno4D (7 plants, 70 windows)
+## Supplementary Table 4. External cross-date leaf association generalization and skip-scan stress tests on Pheno4D (7 plants, 70 windows)
 
 | External Pheno4D association method | Correct (/755) | Plant-equal Precision | Plant-equal Recall | Plant-equal F1 | Skip-scan pooled F1 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -203,22 +172,53 @@ Binary arm code `AZS` toggles silhouette opacity loss $A$ ($L_\alpha$), depth su
 
 ---
 
-## Supplementary Table 6. Fixed-denominator six-stage sequential failure attribution ($N = 52$), BFS conditional diagnostics, learned front-end exploration, and module-combination summary
+## Supplementary Table 5. Local junction refinement (TJR) localization ablations, exact per-seed records, and compute comparison on BFS
 
-| Evaluation stream / Diagnostic arm | Evaluation pool ($N$) | L1–L2 | L3 blocked | L4 blocked | L5 blocked | L6 error | Pass all | Reading MAE (mm) |
+### Supplementary Table 5a. Three-seed exact records (5 decimals) and seed-792 component ablations
+
+| Experimental group | Seed / Scope | Matched (/69) | All-date MAE (mm) | 37 active-point MAE (mm) | Downstream ITA-Full node / edge F1 |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| GeoReg-Base (no refinement) | 792 (frozen) | 63 | 5.86071 | 2.95499 | 0.2083 / 0.0625 |
+| Local image-only fine-tuning | 792 | 63 | 5.86071 | 2.95499 | 0.2083 / 0.0625 |
+| TJR-Single | 792 / 793 / 794 | 62 / 62 / 63 | 6.34888 / 5.39312 / 5.94641 | 2.66098 / 2.69132 / 2.94485 | 0.2041/0.0000; 0.2449/0.0625; 0.2400/0.0625 |
+| **TJR-Single (3-seed mean ± SD)** | 3 seeds | 62–63 | 5.896 ± 0.480 | **2.766 ± 0.156** | 0.2297 / 0.0417 |
+| TJR-Temporal | 792 / 793 / 794 | 64 / 64 / 64 | 5.87260 / 5.74879 / 5.80934 | 2.97715 / 2.74626 / 2.85919 | 0.3529/0.1212; 0.2400/0.0625; 0.3529/0.1212 |
+| **TJR-Temporal (3-seed mean ± SD)** | 3 seeds | **64** | **5.810 ± 0.062** | 2.861 ± 0.115 | **0.3153 / 0.1016** |
+| TJR-Mirror control | 792 / 793 / 794 | 63 / 63 / 63 | 5.86214 / 5.93708 / 5.81870 | 2.95765 / 3.09741 / 2.87665 | 0.2692/0.0606; 0.3200/0.1212; 0.2800/0.1212 |
+| Ablation: Without temporal prior ($-L_t$) | Seed 792 | 63 | 5.856 | 2.947 | 0.3137 / 0.1212 |
+| Ablation: Without repulsion ($-L_{\mathrm{rep}}$) | Seed 792 | **64** | **5.708** | **2.670** | 0.3774 / **0.1765** |
+| Ablation: Without depth support ($-L_v$) | Seed 792 | 63 | 5.875 | 2.981 | 0.2449 / 0.0625 |
+| Ablation: Single-branch degradation | Seed 792 | 63 | 5.924 | 3.074 | **0.4074** / 0.1212 |
+| Ablation: Restored 2D ridge term | Seed 792 | **64** | 5.796 | 2.835 | 0.2041 / 0.0625 |
+
+### Supplementary Table 5b. Four-date 2,000-step equal-step serial continuation runtime and peak memory on BFS (2025)
+
+| BFS Date | Local sphere time (s) | Whole-plant time (s) | Time saved | Local peak memory (MiB) | Whole-plant peak memory (MiB) | Memory reduction |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 06-12 | **288.3** | 581.4 | 50.4% | **1,873.7** | 2,593.7 | 27.8% |
+| 06-17 | **269.2** | 552.6 | 51.3% | **865.7** | 1,521.7 | 43.1% |
+| 06-20 | **290.0** | 775.5 | 62.6% | **977.7** | 1,777.7 | 45.0% |
+| 06-26 | **389.3** | 951.4 | 59.1% | **1,153.7** | 1,849.7 | 37.6% |
+| **Serial total (range)** | **1,236.7 (20.6 min)** | 2,860.8 (47.7 min) | **56.8%** | **865.7–1,873.7** | 1,521.7–2,593.7 | **27.8%–45.0%** |
+
+---
+
+## Supplementary Table 6. Fixed-denominator six-stage sequential failure attribution ($N = 52$), BFS conditional diagnostics (Q0–Q5), learned front-end exploration (P3–P4), and module-combination summary
+
+| Evaluation stream / Diagnostic arm (Fig. 7c code) | Evaluation pool ($N$) | L1–L2 | L3 blocked | L4 blocked | L5 blocked | L6 error | Pass all | Reading MAE (mm) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Automated attribution: GeoReg-3DGS primary | 52 metric-chord | 8 (2+6) | 44 (84.6%) | 0 | 0 | 0 | 0 | — |
-| Automated attribution: OpenMVS reference | 52 metric-chord | 8 (2+6) | 42 (80.8%) | 1 | 0 | 0 | **1** | 0.556 |
-| BFS conditional: Geometry-only baseline | 25 chord / 9 path | 0 / 0 | 25 / 9 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | — |
-| BFS conditional: Automatic nodes + ref. ID | 25 chord / 9 path | 0 / 0 | 23 / 8 | 0 / 0 | 0 / 0 | 0 / 1 | 2 / 0 | 0.661 / 4.691 |
-| BFS conditional: Public stem–petiole + ITA | 25 chord / 9 path | 0 / 0 | 24 / 9 | 0 / 0 | 0 / 0 | 0 / 0 | 1 / 0 | 0.047 / — |
-| BFS conditional: Public junction semantics + ITA | 25 chord / 9 path | 0 / 0 | **3 / 0** | **17 / 6** | 0 / 2 | 0 / 1 | **5 / 0** | 0.112 / 5.316 |
-| BFS conditional: Exact endpoints & ID + PCC | 25 chord / 9 path | 0 / 0 | 0 / 0 | 0 / 0 | **0 / 5** | 0 / 1 | 25 / **3** | 0.000 / **1.697** |
-| BFS conditional: Exact endpoints + local-axis re-est. | 9 path | 0 | 0 | 0 | **5** | 1 | **3** | **1.449** |
-| Learned fusion front-end + monotonic order (BFS) | 25 chord (L2DO) | 0 | 21 | 1 | 0 | 0 | **3** (1 false) | 0.892 |
-| Pure learned front-end + monotonic order (BFS) | 25 chord / 9 path (L2DO) | 0 / 0 | 23 / 9 | **0** / 0 | 0 / 0 | 0 / 0 | **2 / 0** (0 false) | **0.492** / — |
-| Pure learned front-end + ITA (BFS) | 25 chord (L2DO) | 0 | 23 | 2 | 0 | 0 | 0 | — |
-| Frozen learned front-end transfer (CH / CH+BBH) | 27 chord / 13 path | 8 / 8 | 19 / 5 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | — |
+| Automated attribution: GeoReg-3DGS primary (Auto B2) | 52 metric-chord | 8 (2+6) | 44 (84.6%) | 0 | 0 | 0 | 0 | — |
+| Automated attribution: OpenMVS reference (B1) | 52 metric-chord | 8 (2+6) | 42 (80.8%) | 1 | 0 | 0 | **1** | 0.556 |
+| BFS conditional (Q0): Geometry-only baseline | 25 chord / 9 path | 0 / 0 | 25 / 9 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | — |
+| BFS conditional (Q1): Automatic nodes + ref. ID | 25 chord / 9 path | 0 / 0 | 23 / 8 | 0 / 0 | 0 / 0 | 0 / 1 | 2 / 0 | 0.661 / 4.691 |
+| BFS conditional (Q2): Public stem–petiole + ITA | 25 chord / 9 path | 0 / 0 | 24 / 9 | 0 / 0 | 0 / 0 | 0 / 0 | 1 / 0 | 0.047 / — |
+| BFS conditional (Q3): Public junction semantics + ITA | 25 chord / 9 path | 0 / 0 | **3 / 0** | **17 / 6** | 0 / 2 | 0 / 1 | **5 / 0** | 0.112 / 5.316 |
+| BFS conditional (Q4): Exact endpoints & ID + PCC | 25 chord / 9 path | 0 / 0 | 0 / 0 | 0 / 0 | **0 / 5** | 0 / 1 | 25 / **3** | 0.000 / **1.697** |
+| BFS conditional (Q5): Exact endpoints + local-axis re-est. | 9 path | 0 | 0 | 0 | **5** | 1 | **3** | **1.449** |
+| Learned fusion front-end + monotonic order (P3, BFS) | 25 chord (L2DO) | 0 | 21 | 1 | 0 | 0 | **3** (1 false) | 0.892 |
+| Pure learned front-end + monotonic order (P3, BFS) | 25 chord / 9 path (L2DO) | 0 / 0 | 23 / 9 | **0** / 0 | 0 / 0 | 0 / 0 | **2 / 0** (0 false) | **0.492** / — |
+| Pure learned front-end + ITA (P3, BFS) | 25 chord (L2DO) | 0 | 23 | 2 | 0 | 0 | 0 | — |
+| Frozen learned front-end transfer (P4, CH / CH+BBH) | 27 chord / 13 path | 8 / 8 | 19 / 5 | 0 / 0 | 0 / 0 | 0 / 0 | 0 / 0 | — |
 
 *Note:* All rows apply the 2.5 mm primary tolerance and log each pair once at its first failure stage; conditional diagnostics isolate barrier layers and are never pooled into automated coverage. Across the 8-configuration module matrix spanning 3 plants × 2 tolerances = 48 planned cells (Supplementary Fig. 2), 32 execute completely and 16 held-out TJR cells are blocked by entry gating; all 32 executed cells yield 0 full-length automatic arc-length coverage, while on BFS at 2.5 mm adding ITA and seed-792 TJR raises automated direct-edge F1 sequentially from 0 to 0.0625 and 0.1212 with 1 qualified metric-chord reading.
 

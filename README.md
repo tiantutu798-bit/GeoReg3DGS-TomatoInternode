@@ -32,9 +32,9 @@ To ensure clarity and direct auditability during peer review, the source tree is
 ├── reference_ledger/                     # 127-pair cross-date adjudication ledger & leak-free azimuthal splits (>8°)
 ├── configs/                              # Frozen experimental protocols, 3-fold LOPO splits & 7 presets
 ├── summary_tables/
-│   ├── main_tables/                      # Authoritative frozen CSVs for Table 1, Figs. 2–3, 5–7 & Supplementary Tables 1–3, 5–6
+│   ├── main_tables/                      # Authoritative frozen CSVs for Table 1, Figs. 2–3, 5–7 & Supplementary Tables 1–2, 4–6
 │   ├── deepened_ablations/               # 1,450 fixed stations, 24-arm loss ablation, fair 2^3 PCC & 432 non-uniform growth runs
-│   └── tomatowur_v3_95internodes/        # Repaired external static TomatoWUR v3 (14 plants, 95 internodes) for Table 2, Fig. 4 & Supplementary Table 4
+│   └── tomatowur_v3_95internodes/        # Repaired external static TomatoWUR v3 (14 plants, 95 internodes) for Table 2, Fig. 4 & Supplementary Table 3
 ├── supplementary/
 │   └── Supplementary_Material_AGRCOM_EN.md  # Full Supplementary Tables 1–6 & Supplementary Algorithm 1
 ├── DATA_AVAILABILITY_CHECKLIST.md        # Option E peer-review data availability checklist
@@ -48,9 +48,9 @@ To ensure clarity and direct auditability during peer review, the source tree is
 | :--- | :--- |
 | **Fig. 2 & Supplementary Table 1** (Datasets, azimuthal isolation, 34-to-27 pairing, four-tier screening) | `reference_ledger/eligible_pairs_detailed_v3_4.csv`, `reference_ledger/azimuthal_view_isolation_splits.csv`, `reference_ledger/calibration_input_42_dates.csv` |
 | **Table 1, Fig. 3 & Supplementary Table 2** (GeoReg-3DGS vs. OpenMVS/2DGS/Raw-3DGS, 1,450 fixed stations, 24-arm ablation, sparse recalibration) | `summary_tables/main_tables/reference_surface_error_fold*.csv`, `summary_tables/main_tables/appearance_depth_thin_stem.csv`, `summary_tables/main_tables/sparse_view_by_arm.csv`, `summary_tables/deepened_ablations/bfs_1450_shared_stations_by_day.csv`, `summary_tables/deepened_ablations/loss_factorial_summary.json` |
-| **Table 2, Figs. 4–5 & Supplementary Table 4** (Repaired TomatoWUR 95 internodes, analytic helix, fair $2^3$ ablation, non-uniform slip, BFS given-endpoint progression) | `summary_tables/tomatowur_v3_95internodes/summary.csv`, `summary_tables/tomatowur_v3_95internodes/paired.csv`, `summary_tables/deepened_ablations/pcc_fair_factorial_*.csv`, `summary_tables/deepened_ablations/nonuniform_growth_*.csv`, `summary_tables/deepened_ablations/given_endpoint_22_by_branch.csv` |
-| **Fig. 6 & Supplementary Table 5** (Pheno4D cross-date association, dropout/skip stress, 9 wrong-identity controls) | `summary_tables/main_tables/table5_e5_external_validation.csv`, `summary_tables/main_tables/pheno4d_stress_tests.csv`, `summary_tables/main_tables/ita_wrong_identity_controls.csv` |
-| **Supplementary Table 3 & Supplementary Fig. 1** (TJR 3-seed localization, zero-elongation drift, 4-date runtime/memory) | `summary_tables/main_tables/tjr_per_seed_comparison.csv`, `summary_tables/main_tables/tjr_equal_step_resource_runs.csv`, `summary_tables/main_tables/tjr_zero_elongation_shift_trials.csv` |
+| **Table 2, Figs. 4–5 & Supplementary Table 3** (Repaired TomatoWUR 95 internodes, analytic helix, fair $2^3$ ablation, non-uniform slip G0–G4, BFS given-endpoint progression) | `summary_tables/tomatowur_v3_95internodes/summary.csv`, `summary_tables/tomatowur_v3_95internodes/paired.csv`, `summary_tables/deepened_ablations/pcc_fair_factorial_*.csv`, `summary_tables/deepened_ablations/nonuniform_growth_*.csv`, `summary_tables/deepened_ablations/given_endpoint_22_by_branch.csv` |
+| **Fig. 6 & Supplementary Table 4** (Pheno4D cross-date association, dropout/skip stress, 9 wrong-identity controls) | `summary_tables/main_tables/table5_e5_external_validation.csv`, `summary_tables/main_tables/pheno4d_stress_tests.csv`, `summary_tables/main_tables/ita_wrong_identity_controls.csv` |
+| **Supplementary Table 5 & Supplementary Fig. 1** (TJR 3-seed localization, zero-elongation drift, 4-date runtime/memory) | `summary_tables/main_tables/tjr_per_seed_comparison.csv`, `summary_tables/main_tables/tjr_equal_step_resource_runs.csv`, `summary_tables/main_tables/tjr_zero_elongation_shift_trials.csv` |
 | **Fig. 7, Supplementary Table 6 & Supplementary Fig. 2** (Fixed-denominator L1–L6 attribution, tolerance/scale sweeps, BFS conditional ladder, 48-cell matrix & workstation compute) | `summary_tables/main_tables/failure_attribution_waterfall.csv`, `summary_tables/main_tables/tolerance_sensitivity.csv`, `summary_tables/main_tables/scale_perturbation_sensitivity.csv`, `summary_tables/deepened_ablations/bfs_Q0_Q5_conditional_ladder.csv`, `summary_tables/main_tables/module_combinations_48cells.csv`, `summary_tables/main_tables/e9_stage_summary.csv` |
 
 ---
